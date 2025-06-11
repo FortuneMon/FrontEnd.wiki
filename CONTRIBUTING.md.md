@@ -1,1 +1,7 @@
-> # Pull Request 방식
+> # Issue
+
+> # Git branch
+
+> # Git Commit Convention
+
+> # Pull Request
